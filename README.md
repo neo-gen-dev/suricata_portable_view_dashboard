@@ -9,7 +9,7 @@ A lightweight, dependency-free Python dashboard that reads Suricata EVE JSON and
 - Correct priority mapping: `1 = high`, `2 = medium`, `3 = low`
 - Read-only API with raw EVE records excluded
 - No third-party Python packages
-- Sanitized demonstration data included
+- Sanitised demonstration data included
 
 ## Architecture
 
@@ -58,7 +58,7 @@ python3 app.py --eve-path /path/to/eve.json --host 127.0.0.1 --port 8765
 
 The default binding is local-only. For access from your own devices, prefer **Tailscale** and firewall the service to the private tailnet. For a public portfolio demo, use only `examples/eve-sanitized.json`.
 
-Do not forward port 8765 directly from a home router. This small server intentionally has no authentication, TLS, rate limiting or multi-user authorization. For controlled remote deployment, keep it on `127.0.0.1` behind Caddy or Nginx with HTTPS plus Cloudflare Access, or use Tailscale.
+Do not forward port 8765 directly from a home router. This small server intentionally has no authentication, TLS, rate limiting or multi-user authorisation. For controlled remote deployment, keep it on `127.0.0.1` behind Caddy or Nginx with HTTPS plus Cloudflare Access, or use Tailscale.
 
 ## Privacy
 
@@ -89,6 +89,3 @@ git push -u origin main
 
 Enable GitHub secret scanning, push protection, Dependabot and private vulnerability reporting in repository settings. Suggested topics: `suricata`, `ids`, `network-security`, `python`, `eve-json`, `cybersecurity`.
 
-## License
-
-MIT. See [LICENSE](LICENSE).
