@@ -1,4 +1,4 @@
-# Suricata Host-Focused IDS Web Dashboard
+# Suricata IDS Web Dashboard
 
 A lightweight, dependency-free Python dashboard that reads Suricata EVE JSON and displays recent alerts and network events in a browser. Suricata is primarily a network IDS/IPS/NSM engine; when its sensor observes traffic for one host, this project provides a host-focused view rather than a traditional file-integrity HIDS.
 
