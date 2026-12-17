@@ -1,12 +1,12 @@
 # Suricata IDS Web Dashboard
 
-A lightweight, dependency-free Python dashboard that reads Suricata EVE JSON and displays recent alerts and network events in a browser. Suricata is primarily a network IDS/IPS/NSM engine; when its sensor observes traffic for one host, this project provides a host-focused view rather than a traditional file-integrity HIDS.
+A lightweight and portable Python dashboard that reads Suricata EVE JSON and displays recent alerts and network events in a browser. Suricata is primarily a network IDS/IPS/NSM engine; when its sensor observes traffic for one host, this project provides a host-focused view rather than a traditional file-integrity HIDS.
 
 ## Features
 
 - Alert counts, priorities, event types, top sources and destinations
 - Recent DNS, HTTP, TLS and alert activity
-- Correct priority mapping: `1 = high`, `2 = medium`, `3 = low`
+- Priority mapping: `1 = high`, `2 = medium`, `3 = low`
 - Read-only API with raw EVE records excluded
 - No third-party Python packages
 - Sanitised demonstration data included
@@ -29,11 +29,11 @@ cd suricata-host-ids-dashboard
 python3 app.py --eve-path examples/eve-sanitized.json
 ```
 
-Open `http://127.0.0.1:8765`.
+Launch `http://127.0.0.1:8765` in a browser.
 
 ## Use with Suricata
 
-Confirm EVE output is enabled and the log exists:
+Confirm EVE output is enabled, and the log exists:
 
 ```bash
 sudo suricata-update
