@@ -24,8 +24,8 @@ Browser -> Python dashboard -> /var/log/suricata/eve.json
 Requires Python 3.9 or newer.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/suricata-host-ids-dashboard.git
-cd suricata-host-ids-dashboard
+git clone https://github.com/YOUR-USERNAME/suricata-ids-dashboard.git
+cd suricata-ids-dashboard
 python3 app.py --eve-path examples/eve-sanitized.json
 ```
 
